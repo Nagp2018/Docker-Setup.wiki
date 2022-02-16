@@ -1,4 +1,4 @@
-### ## ****NOTE: You must have admin rights to proceed with this Installation, or you can raise an IT Ticket as well for below set up. ****
+### NOTE: You must have admin rights to proceed with this Installation, or you can raise an IT Ticket as well for below set up.
 
 1.	Install Ubuntu from Microsoft Store
 2.	 
